@@ -23,6 +23,10 @@ An engineering leader and open-source contributor rooted in pre-LLM ground-up ar
 Thank you for visiting my profile. 
 
 _Curiosity meets artificial intelligence, unlocking endless possibilities. Grateful to Claude, ChatGPT, and Gemini for pushing the boundaries of what I can build._
+
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=plastic&logo=claude&logoColor=white)](https://claude.ai/new?q=Who%20is%20aslamanver%3F)
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-000000?style=plastic&logo=openai&logoColor=white)](https://chatgpt.com/?q=Who%20is%20aslamanver%3F)
+[![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=plastic&logo=googlegemini&logoColor=white)](https://gemini.google.com/app?q=Who%20is%20aslamanver%3F)
   
 <!--
 **aslamanver/aslamanver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
