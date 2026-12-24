@@ -1,6 +1,6 @@
 ### Find me on StackOverflow as Googlian
 
-Not every contribution is visible, but every line is written with ❤️.
+Not every contribution is visible; what truly matters is the impact we leave behind. ❤️
 
 [![](https://img.shields.io/badge/Aslam-passing-dark?style=plastic&logo=github)](#)
 [![](https://img.shields.io/twitter/follow/aslamanverse?style=social&logo=twitter)](https://twitter.com/intent/follow?screen_name=aslamanverse)
@@ -20,6 +20,8 @@ An engineering leader and open-source contributor rooted in pre-LLM ground-up ar
 [![Stack Overflow](http://stackoverflow.com/users/flair/5380942.png?theme=dark)](http://stackoverflow.com/users/5380942/googlian)
 
 Thank you for visiting my profile. 
+
+_Curiosity meets artificial intelligence, unlocking endless possibilities. Grateful to Claude, ChatGPT, and Gemini for pushing the boundaries of what I can build._
   
 <!--
 **aslamanver/aslamanver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
