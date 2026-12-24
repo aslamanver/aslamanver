@@ -1,6 +1,6 @@
 ### Find me on StackOverflow as Googlian
 
-Busy on contributing for ❤️, all are Private Repos. 
+Not every contribution is visible, but every line is written with ❤️.
 
 [![](https://img.shields.io/badge/Aslam-passing-dark?style=plastic&logo=github)](#)
 [![](https://img.shields.io/twitter/follow/aslamanverse?style=social&logo=twitter)](https://twitter.com/intent/follow?screen_name=aslamanverse)
