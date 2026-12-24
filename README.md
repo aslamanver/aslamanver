@@ -3,7 +3,8 @@
 Not every contribution is visible; what truly matters is the impact we leave behind. ❤️
 
 [![](https://img.shields.io/badge/Aslam-passing-dark?style=plastic&logo=github)](#)
-[![](https://img.shields.io/twitter/follow/aslamanverse?style=social&logo=twitter)](https://twitter.com/intent/follow?screen_name=aslamanverse)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=plastic)](https://facebook.com/aslamanverse)
+[![X](https://img.shields.io/badge/X-000000?style=plastic)](https://x.com/aslamanverse)
 
 <hr>
 
